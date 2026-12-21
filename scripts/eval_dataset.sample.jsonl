@@ -1,0 +1,4 @@
+{"id": "Q001", "category": "text", "question": "系统支持哪些工作模式？默认启用哪种模式？", "expected_pages": [2], "gold_keywords": ["自动", "默认"], "should_reject": false}
+{"id": "Q002", "category": "table", "question": "型号 X200 在额定负载下的最大输出功率和防护等级分别是多少？", "expected_pages": [6], "gold_keywords": ["X200", "IP65"], "should_reject": false}
+{"id": "Q003", "category": "image", "question": "第4页系统架构图中，数据采集模块之后接入的是哪个组件？", "expected_pages": [4], "gold_keywords": ["边缘网关"], "should_reject": false}
+{"id": "Q004", "category": "reject", "question": "文档中提到火星银行 2026 年第一季度的净利润是多少亿元？", "expected_pages": [], "gold_keywords": [], "should_reject": true}
