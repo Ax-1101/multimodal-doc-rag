@@ -58,7 +58,7 @@ def main():
             if not task.artifact_key:
                 summary.append({'document_id': document_id, 'status': 'skipped_no_artifact'})
                 continue
-            artifact_dir = resource_path(settings, task.artifact_key)
+            artifact_dir = resource_path(settings, task.artifact_key + '/normalized.json').parent
             artifact = load_artifacts(artifact_dir, task.artifact_key)
             artifact.update(document_id=document_id, version=version)
             chunks = build_chunks(
